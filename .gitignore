@@ -1,0 +1,23 @@
+# Local account and working files
+.private/
+.env*
+*.log
+node_modules/
+*-cache/
+# Private PC exports, local bundle and rendered captures
+*.html
+!index.html
+skins.js
+arms.js
+chute-data.js
+ground-data.js
+hud-art.mjs
+menu-art.mjs
+weapon-motion.mjs
+weapon-pcm.json
+weapon-cues.json
+*.fl3
+*.pack2
+tests/*.jpg
+tests/*.png
+__pycache__/
